@@ -1,0 +1,10 @@
+# build / cache
+build/
+__pycache__/
+*.pyc
+
+# local backups & runtime state
+.backup/
+.workbuddy/
+bypass_state.txt
+
