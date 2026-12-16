@@ -1,0 +1,100 @@
+{
+  "CertificateRevocation": {
+    "type": 4,
+    "value": 1
+  },
+  "DisableCachingOfSSLPages": {
+    "type": 4,
+    "value": 0
+  },
+  "IE5_UA_Backup_Flag": {
+    "type": 1,
+    "value": "5.0"
+  },
+  "PrivacyAdvanced": {
+    "type": 4,
+    "value": 1
+  },
+  "SecureProtocols": {
+    "type": 4,
+    "value": 10912
+  },
+  "User Agent": {
+    "type": 1,
+    "value": "Mozilla/4.0 (compatible; MSIE 8.0; Win32)"
+  },
+  "ZonesSecurityUpgrade": {
+    "type": 3,
+    "value": {
+      "__bytes__": "df376cc38d0dda01"
+    }
+  },
+  "SecureProtocolsUpdated": {
+    "type": 4,
+    "value": 1
+  },
+  "EnableNegotiate": {
+    "type": 4,
+    "value": 1
+  },
+  "ProxyEnable": {
+    "type": 4,
+    "value": 1
+  },
+  "MigrateProxy": {
+    "type": 4,
+    "value": 1
+  },
+  "WarnonZoneCrossing": {
+    "type": 4,
+    "value": 0
+  },
+  "EnableHttp1_1": {
+    "type": 4,
+    "value": 1
+  },
+  "EnableHTTP2": {
+    "type": 4,
+    "value": 1
+  },
+  "ProxyHttp1.1": {
+    "type": 4,
+    "value": 1
+  },
+  "WarnonBadCertRecving": {
+    "type": 4,
+    "value": 1
+  },
+  "WarnOnPostRedirect": {
+    "type": 4,
+    "value": 1
+  },
+  "EnablePunycode": {
+    "type": 4,
+    "value": 1
+  },
+  "ShowPunycode": {
+    "type": 4,
+    "value": 0
+  },
+  "UrlEncoding": {
+    "type": 4,
+    "value": 0
+  },
+  "ProxyServer": {
+    "type": 1,
+    "value": "192.168.1.44:8502"
+  },
+  "MaxConnectionsPer1_0Server": {
+    "type": 4,
+    "value": 10
+  },
+  "MaxConnectionsPerServer": {
+    "type": 4,
+    "value": 10
+  },
+  "ProxyOverride": {
+    "type": 1,
+    "value": "*zhihu.com;*zhimg.com;*jd.com;100ime-iat-api.xfyun.cn;*360buyimg.com;localhost;*.local;127.*;10.*;172.16.*;172.17.*;172.18.*;172.19.*;172.2*;172.30.*;172.31.*;192.168.*;*douyin.com;*douyinpic.com;*douyincdn.com;*douyinstatic.com;*douyinvod.com;*iesdouyin.com;*amemv.com;*snssdk.com;*isnssdk.com;*zijieapi.com;*bytedance.com;*bytedance.net;*bytecdn.cn;*byteimg.com;*byted-static.com;*bytednsdoc.com;*bytescm.com;*bytegecko.com;*ibyteimg.com;*pstatp.com;*ecombdapi.com;*jinritemai.com"
+  }
+}
